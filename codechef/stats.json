@@ -136,6 +136,15 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
+      "UNIQRA - UNIQRA": {
+        "category": "star1",
+        "date": "2026-12-14T15:39:43.216Z",
+        "difficulty": "Beginner",
+        "displayText": "Beginner",
+        "rating": null,
+        "stars": "1★",
+        "tier": "1★ Beginner Level"
+      },
       "UNIQUE2 - UNIQUE2": {
         "category": "star1",
         "date": "2026-10-19T13:34:47.418Z",
@@ -163,18 +172,18 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
-      "UNIQRA - UNIQRA": {
+      "CELEB - CELEB": {
         "difficulty": "Beginner",
         "rating": null,
         "stars": "1★",
         "tier": "1★ Beginner Level",
         "category": "star1",
         "displayText": "Beginner",
-        "date": "2026-12-14T15:39:43.216Z"
+        "date": "2026-12-14T16:07:28.344Z"
       }
     },
-    "solved": 19,
-    "star1": 19,
+    "solved": 20,
+    "star1": 20,
     "star2_3": 0,
     "star4_5": 0,
     "star6_7": 0
