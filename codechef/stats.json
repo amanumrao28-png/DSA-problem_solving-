@@ -91,6 +91,15 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
+      "FACHOCO - FACHOCO": {
+        "category": "star1",
+        "date": "2026-12-14T15:25:22.426Z",
+        "difficulty": "Beginner",
+        "displayText": "Beginner",
+        "rating": null,
+        "stars": "1★",
+        "tier": "1★ Beginner Level"
+      },
       "GOALS - GOALS": {
         "category": "star1",
         "date": "2026-10-26T14:41:12.773Z",
@@ -145,18 +154,18 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
-      "FACHOCO - FACHOCO": {
+      "VOCOUNT - VOCOUNT": {
         "difficulty": "Beginner",
         "rating": null,
         "stars": "1★",
         "tier": "1★ Beginner Level",
         "category": "star1",
         "displayText": "Beginner",
-        "date": "2026-12-14T15:25:22.426Z"
+        "date": "2026-12-14T15:29:29.927Z"
       }
     },
-    "solved": 17,
-    "star1": 17,
+    "solved": 18,
+    "star1": 18,
     "star2_3": 0,
     "star4_5": 0,
     "star6_7": 0
