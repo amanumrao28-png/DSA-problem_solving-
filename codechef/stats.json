@@ -118,6 +118,15 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
+      "ROYALTOUR - ROYALTOUR": {
+        "category": "star1",
+        "date": "2026-11-25T15:24:21.707Z",
+        "difficulty": "Beginner",
+        "displayText": "Beginner",
+        "rating": null,
+        "stars": "1★",
+        "tier": "1★ Beginner Level"
+      },
       "UNIQUE2 - UNIQUE2": {
         "category": "star1",
         "date": "2026-10-19T13:34:47.418Z",
@@ -136,18 +145,18 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
-      "ROYALTOUR - ROYALTOUR": {
+      "FACHOCO - FACHOCO": {
         "difficulty": "Beginner",
         "rating": null,
         "stars": "1★",
         "tier": "1★ Beginner Level",
         "category": "star1",
         "displayText": "Beginner",
-        "date": "2026-11-25T15:24:21.707Z"
+        "date": "2026-12-14T15:25:22.426Z"
       }
     },
-    "solved": 16,
-    "star1": 16,
+    "solved": 17,
+    "star1": 17,
     "star2_3": 0,
     "star4_5": 0,
     "star6_7": 0
