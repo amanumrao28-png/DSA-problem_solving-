@@ -1,14 +1,18 @@
 {
   "neetcode": {
-    "solved": 1,
-    "easy": 1,
-    "medium": 0,
+    "easy": 2,
     "hard": 0,
+    "medium": 0,
     "shas": {
       "duplicate-integer": {
+        "date": "2026-12-14T06:39:19.069Z",
+        "difficulty": "Easy"
+      },
+      "is-anagram": {
         "difficulty": "Easy",
-        "date": "2026-12-14T06:39:19.069Z"
+        "date": "2026-12-14T06:47:56.840Z"
       }
-    }
+    },
+    "solved": 2
   }
 }
