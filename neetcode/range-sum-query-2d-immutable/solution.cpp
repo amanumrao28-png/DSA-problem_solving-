@@ -1,0 +1,9 @@
+class NumMatrix {
+public:
+vector<vector<int>>mat;
+    NumMatrix(vector<vector<int>>& matrix) {
+       this->mat=matrix;
+    }
+    
+    int sumRegion(int row1, int col1, int row2, int col2) {
+        int ans=0;
