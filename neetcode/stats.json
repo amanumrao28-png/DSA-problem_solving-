@@ -1,6 +1,6 @@
 {
   "neetcode": {
-    "easy": 2,
+    "easy": 3,
     "hard": 0,
     "medium": 0,
     "shas": {
@@ -9,10 +9,14 @@
         "difficulty": "Easy"
       },
       "is-anagram": {
+        "date": "2026-12-14T06:47:56.840Z",
+        "difficulty": "Easy"
+      },
+      "two-integer-sum": {
         "difficulty": "Easy",
-        "date": "2026-12-14T06:47:56.840Z"
+        "date": "2026-12-14T06:50:59.716Z"
       }
     },
-    "solved": 2
+    "solved": 3
   }
 }
