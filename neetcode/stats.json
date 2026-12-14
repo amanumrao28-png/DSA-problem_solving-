@@ -1,6 +1,6 @@
 {
   "neetcode": {
-    "easy": 3,
+    "easy": 4,
     "hard": 0,
     "medium": 0,
     "shas": {
@@ -13,10 +13,14 @@
         "difficulty": "Easy"
       },
       "two-integer-sum": {
+        "date": "2026-12-14T06:50:59.716Z",
+        "difficulty": "Easy"
+      },
+      "range-sum-query-immutable": {
         "difficulty": "Easy",
-        "date": "2026-12-14T06:50:59.716Z"
+        "date": "2026-12-14T12:16:07.400Z"
       }
     },
-    "solved": 3
+    "solved": 4
   }
 }
