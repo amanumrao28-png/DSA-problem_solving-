@@ -2,8 +2,12 @@
   "neetcode": {
     "easy": 5,
     "hard": 0,
-    "medium": 4,
+    "medium": 5,
     "shas": {
+      "anagram-groups": {
+        "date": "2026-12-15T09:16:48.837Z",
+        "difficulty": "Medium"
+      },
       "duplicate-integer": {
         "date": "2026-12-14T06:39:19.069Z",
         "difficulty": "Easy"
@@ -36,11 +40,11 @@
         "date": "2026-12-14T06:50:59.716Z",
         "difficulty": "Easy"
       },
-      "anagram-groups": {
+      "top-k-elements-in-list": {
         "difficulty": "Medium",
-        "date": "2026-12-15T09:16:48.837Z"
+        "date": "2026-12-15T09:52:22.152Z"
       }
     },
-    "solved": 9
+    "solved": 10
   }
 }
