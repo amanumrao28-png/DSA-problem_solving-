@@ -1,6 +1,6 @@
 {
   "neetcode": {
-    "easy": 4,
+    "easy": 5,
     "hard": 0,
     "medium": 3,
     "shas": {
@@ -24,15 +24,19 @@
         "date": "2026-12-14T12:16:07.400Z",
         "difficulty": "Easy"
       },
+      "subarray-sum-equals-k": {
+        "date": "2026-12-15T07:37:01.453Z",
+        "difficulty": "Medium"
+      },
       "two-integer-sum": {
         "date": "2026-12-14T06:50:59.716Z",
         "difficulty": "Easy"
       },
-      "subarray-sum-equals-k": {
-        "difficulty": "Medium",
-        "date": "2026-12-15T07:37:01.453Z"
+      "find-pivot-index": {
+        "difficulty": "Easy",
+        "date": "2026-12-15T08:13:05.539Z"
       }
     },
-    "solved": 7
+    "solved": 8
   }
 }
