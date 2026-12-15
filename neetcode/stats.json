@@ -2,10 +2,14 @@
   "neetcode": {
     "easy": 5,
     "hard": 0,
-    "medium": 3,
+    "medium": 4,
     "shas": {
       "duplicate-integer": {
         "date": "2026-12-14T06:39:19.069Z",
+        "difficulty": "Easy"
+      },
+      "find-pivot-index": {
+        "date": "2026-12-15T08:13:05.539Z",
         "difficulty": "Easy"
       },
       "is-anagram": {
@@ -32,11 +36,11 @@
         "date": "2026-12-14T06:50:59.716Z",
         "difficulty": "Easy"
       },
-      "find-pivot-index": {
-        "difficulty": "Easy",
-        "date": "2026-12-15T08:13:05.539Z"
+      "anagram-groups": {
+        "difficulty": "Medium",
+        "date": "2026-12-15T09:16:48.837Z"
       }
     },
-    "solved": 8
+    "solved": 9
   }
 }
