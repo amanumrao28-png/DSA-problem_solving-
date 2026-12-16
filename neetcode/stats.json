@@ -2,7 +2,7 @@
   "neetcode": {
     "easy": 5,
     "hard": 0,
-    "medium": 5,
+    "medium": 6,
     "shas": {
       "anagram-groups": {
         "date": "2026-12-15T09:16:48.837Z",
@@ -36,15 +36,19 @@
         "date": "2026-12-15T07:37:01.453Z",
         "difficulty": "Medium"
       },
+      "top-k-elements-in-list": {
+        "date": "2026-12-15T09:52:22.152Z",
+        "difficulty": "Medium"
+      },
       "two-integer-sum": {
         "date": "2026-12-14T06:50:59.716Z",
         "difficulty": "Easy"
       },
-      "top-k-elements-in-list": {
+      "valid-sudoku": {
         "difficulty": "Medium",
-        "date": "2026-12-15T09:52:22.152Z"
+        "date": "2026-12-16T07:18:21.759Z"
       }
     },
-    "solved": 10
+    "solved": 11
   }
 }
