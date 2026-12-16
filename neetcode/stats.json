@@ -2,7 +2,7 @@
   "neetcode": {
     "easy": 5,
     "hard": 0,
-    "medium": 6,
+    "medium": 7,
     "shas": {
       "anagram-groups": {
         "date": "2026-12-15T09:16:48.837Z",
@@ -45,10 +45,14 @@
         "difficulty": "Easy"
       },
       "valid-sudoku": {
+        "date": "2026-12-16T07:18:21.759Z",
+        "difficulty": "Medium"
+      },
+      "longest-consecutive-sequence": {
         "difficulty": "Medium",
-        "date": "2026-12-16T07:18:21.759Z"
+        "date": "2026-12-16T11:49:12.849Z"
       }
     },
-    "solved": 11
+    "solved": 12
   }
 }
