@@ -19,6 +19,15 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
+      "CELEB - CELEB": {
+        "category": "star1",
+        "date": "2026-12-14T16:07:28.344Z",
+        "difficulty": "Beginner",
+        "displayText": "Beginner",
+        "rating": null,
+        "stars": "1★",
+        "tier": "1★ Beginner Level"
+      },
       "CGOOE - CGOOE": {
         "category": "star1",
         "date": "2026-10-19T13:41:57.572Z",
@@ -172,18 +181,18 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
-      "CELEB - CELEB": {
+      "FIVESETS - FIVESETS": {
         "difficulty": "Beginner",
         "rating": null,
         "stars": "1★",
         "tier": "1★ Beginner Level",
         "category": "star1",
         "displayText": "Beginner",
-        "date": "2026-12-14T16:07:28.344Z"
+        "date": "2026-12-16T15:13:29.756Z"
       }
     },
-    "solved": 20,
-    "star1": 20,
+    "solved": 21,
+    "star1": 21,
     "star2_3": 0,
     "star4_5": 0,
     "star6_7": 0
