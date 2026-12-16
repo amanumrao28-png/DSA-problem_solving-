@@ -53,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0056-merge-intervals](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/0056-merge-intervals) |
 | [0057-insert-interval](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/0057-insert-interval) |
 | [0303-range-sum-query-immutable](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/0303-range-sum-query-immutable) |
+| [0304-range-sum-query-2d-immutable](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/0304-range-sum-query-2d-immutable) |
 | [0435-non-overlapping-intervals](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/0435-non-overlapping-intervals) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/0453-minimum-moves-to-equal-array-elements) |
 | [0525-contiguous-array](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/0525-contiguous-array) |
@@ -140,6 +141,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0303-range-sum-query-immutable](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/0303-range-sum-query-immutable) |
+| [0304-range-sum-query-2d-immutable](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/0304-range-sum-query-2d-immutable) |
 | [0525-contiguous-array](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/0525-contiguous-array) |
 | [0724-find-pivot-index](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/0724-find-pivot-index) |
 | [1046-max-consecutive-ones-iii](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/1046-max-consecutive-ones-iii) |
@@ -173,6 +175,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0304-range-sum-query-2d-immutable](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/0304-range-sum-query-2d-immutable) |
 | [1396-count-servers-that-communicate](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/1396-count-servers-that-communicate) |
 | [2606-difference-between-ones-and-zeros-in-row-and-column](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/2606-difference-between-ones-and-zeros-in-row-and-column) |
 | [2631-sort-the-students-by-their-kth-score](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/2631-sort-the-students-by-their-kth-score) |
@@ -202,4 +205,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0303-range-sum-query-immutable](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/0303-range-sum-query-immutable) |
+| [0304-range-sum-query-2d-immutable](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/0304-range-sum-query-2d-immutable) |
 <!---LeetCode Topics End-->
