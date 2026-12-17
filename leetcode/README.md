@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0128-longest-consecutive-sequence](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/0128-longest-consecutive-sequence) |
 | [0525-contiguous-array](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/0525-contiguous-array) |
 | [1370-count-number-of-nice-subarrays](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/1370-count-number-of-nice-subarrays) |
 | [1460-number-of-substrings-containing-all-three-characters](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/1460-number-of-substrings-containing-all-three-characters) |
@@ -52,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0056-merge-intervals](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/0056-merge-intervals) |
 | [0057-insert-interval](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/0057-insert-interval) |
+| [0128-longest-consecutive-sequence](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/0128-longest-consecutive-sequence) |
 | [0303-range-sum-query-immutable](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/0303-range-sum-query-immutable) |
 | [0304-range-sum-query-2d-immutable](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/0304-range-sum-query-2d-immutable) |
 | [0435-non-overlapping-intervals](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/0435-non-overlapping-intervals) |
@@ -171,6 +173,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Union-Find
 |  |
 | ------- |
+| [0128-longest-consecutive-sequence](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/0128-longest-consecutive-sequence) |
 | [1396-count-servers-that-communicate](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/1396-count-servers-that-communicate) |
 ## Matrix
 |  |
