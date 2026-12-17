@@ -2,7 +2,7 @@
   "neetcode": {
     "easy": 7,
     "hard": 0,
-    "medium": 9,
+    "medium": 10,
     "shas": {
       "anagram-groups": {
         "date": "2026-12-15T09:16:48.837Z",
@@ -44,6 +44,10 @@
         "date": "2026-12-17T12:54:59.094Z",
         "difficulty": "Easy"
       },
+      "remove-duplicates-from-sorted-array-ii": {
+        "date": "2026-12-17T13:00:47.359Z",
+        "difficulty": "Medium"
+      },
       "subarray-sum-equals-k": {
         "date": "2026-12-15T07:37:01.453Z",
         "difficulty": "Medium"
@@ -64,11 +68,11 @@
         "date": "2026-12-16T07:18:21.759Z",
         "difficulty": "Medium"
       },
-      "remove-duplicates-from-sorted-array-ii": {
+      "max-water-container": {
         "difficulty": "Medium",
-        "date": "2026-12-17T13:00:47.359Z"
+        "date": "2026-12-17T13:29:39.884Z"
       }
     },
-    "solved": 16
+    "solved": 17
   }
 }
