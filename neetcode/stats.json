@@ -2,11 +2,15 @@
   "neetcode": {
     "easy": 8,
     "hard": 1,
-    "medium": 11,
+    "medium": 12,
     "shas": {
       "anagram-groups": {
         "date": "2026-12-15T09:16:48.837Z",
         "difficulty": "Medium"
+      },
+      "contains-duplicate-ii": {
+        "date": "2026-12-18T12:47:35.533Z",
+        "difficulty": "Easy"
       },
       "duplicate-integer": {
         "date": "2026-12-14T06:39:19.069Z",
@@ -80,11 +84,11 @@
         "date": "2026-12-16T07:18:21.759Z",
         "difficulty": "Medium"
       },
-      "contains-duplicate-ii": {
-        "difficulty": "Easy",
-        "date": "2026-12-18T12:47:35.533Z"
+      "number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold": {
+        "difficulty": "Medium",
+        "date": "2026-12-18T12:58:01.565Z"
       }
     },
-    "solved": 20
+    "solved": 21
   }
 }
