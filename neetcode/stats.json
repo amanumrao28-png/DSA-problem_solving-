@@ -1,7 +1,7 @@
 {
   "neetcode": {
     "easy": 7,
-    "hard": 0,
+    "hard": 1,
     "medium": 11,
     "shas": {
       "anagram-groups": {
@@ -56,6 +56,10 @@
         "date": "2026-12-15T07:37:01.453Z",
         "difficulty": "Medium"
       },
+      "three-integer-sum": {
+        "date": "2026-12-18T11:41:36.257Z",
+        "difficulty": "Medium"
+      },
       "top-k-elements-in-list": {
         "date": "2026-12-15T09:52:22.152Z",
         "difficulty": "Medium"
@@ -72,11 +76,11 @@
         "date": "2026-12-16T07:18:21.759Z",
         "difficulty": "Medium"
       },
-      "three-integer-sum": {
-        "difficulty": "Medium",
-        "date": "2026-12-18T11:41:36.257Z"
+      "trapping-rain-water": {
+        "difficulty": "Hard",
+        "date": "2026-12-18T12:18:14.467Z"
       }
     },
-    "solved": 18
+    "solved": 19
   }
 }
