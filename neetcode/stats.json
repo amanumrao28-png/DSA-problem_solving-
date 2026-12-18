@@ -1,6 +1,6 @@
 {
   "neetcode": {
-    "easy": 7,
+    "easy": 8,
     "hard": 1,
     "medium": 11,
     "shas": {
@@ -64,6 +64,10 @@
         "date": "2026-12-15T09:52:22.152Z",
         "difficulty": "Medium"
       },
+      "trapping-rain-water": {
+        "date": "2026-12-18T12:18:14.467Z",
+        "difficulty": "Hard"
+      },
       "two-integer-sum": {
         "date": "2026-12-14T06:50:59.716Z",
         "difficulty": "Easy"
@@ -76,11 +80,11 @@
         "date": "2026-12-16T07:18:21.759Z",
         "difficulty": "Medium"
       },
-      "trapping-rain-water": {
-        "difficulty": "Hard",
-        "date": "2026-12-18T12:18:14.467Z"
+      "contains-duplicate-ii": {
+        "difficulty": "Easy",
+        "date": "2026-12-18T12:47:35.533Z"
       }
     },
-    "solved": 19
+    "solved": 20
   }
 }
