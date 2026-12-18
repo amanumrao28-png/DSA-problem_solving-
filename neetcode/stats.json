@@ -1,6 +1,6 @@
 {
   "neetcode": {
-    "easy": 8,
+    "easy": 9,
     "hard": 1,
     "medium": 12,
     "shas": {
@@ -34,6 +34,10 @@
       },
       "max-water-container": {
         "date": "2026-12-17T13:29:39.884Z",
+        "difficulty": "Medium"
+      },
+      "number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold": {
+        "date": "2026-12-18T12:58:01.565Z",
         "difficulty": "Medium"
       },
       "products-of-array-discluding-self": {
@@ -84,11 +88,11 @@
         "date": "2026-12-16T07:18:21.759Z",
         "difficulty": "Medium"
       },
-      "number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold": {
-        "difficulty": "Medium",
-        "date": "2026-12-18T12:58:01.565Z"
+      "buy-and-sell-crypto": {
+        "difficulty": "Easy",
+        "date": "2026-12-18T13:21:42.985Z"
       }
     },
-    "solved": 21
+    "solved": 22
   }
 }
