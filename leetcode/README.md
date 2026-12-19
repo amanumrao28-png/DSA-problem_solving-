@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1460-number-of-substrings-containing-all-three-characters](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/1460-number-of-substrings-containing-all-three-characters) |
 | [1756-minimum-deletions-to-make-string-balanced](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/1756-minimum-deletions-to-make-string-balanced) |
+| [2093-check-if-string-is-a-prefix-of-array](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/2093-check-if-string-is-a-prefix-of-array) |
 | [2243-check-if-all-as-appears-before-all-bs](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/2243-check-if-all-as-appears-before-all-bs) |
 | [2427-first-letter-to-appear-twice](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/2427-first-letter-to-appear-twice) |
 | [2476-check-distances-between-same-letters](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/2476-check-distances-between-same-letters) |
@@ -69,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1445-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/1445-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
 | [1525-queries-on-a-permutation-with-key](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/1525-queries-on-a-permutation-with-key) |
 | [1586-longest-subarray-of-1s-after-deleting-one-element](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/1586-longest-subarray-of-1s-after-deleting-one-element) |
+| [2093-check-if-string-is-a-prefix-of-array](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/2093-check-if-string-is-a-prefix-of-array) |
 | [2476-check-distances-between-same-letters](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/2476-check-distances-between-same-letters) |
 | [2547-odd-string-difference](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/2547-odd-string-difference) |
 | [2548-destroy-sequential-targets](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/2548-destroy-sequential-targets) |
@@ -109,6 +111,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [2093-check-if-string-is-a-prefix-of-array](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/2093-check-if-string-is-a-prefix-of-array) |
 | [2581-divide-players-into-teams-of-equal-skill](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/2581-divide-players-into-teams-of-equal-skill) |
 ## Sorting
 |  |
