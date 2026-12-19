@@ -2,7 +2,7 @@
   "neetcode": {
     "easy": 9,
     "hard": 1,
-    "medium": 13,
+    "medium": 14,
     "shas": {
       "anagram-groups": {
         "date": "2026-12-15T09:16:48.837Z",
@@ -34,6 +34,10 @@
       },
       "longest-consecutive-sequence": {
         "date": "2026-12-16T11:49:12.849Z",
+        "difficulty": "Medium"
+      },
+      "longest-substring-without-duplicates": {
+        "date": "2026-12-18T13:34:33.979Z",
         "difficulty": "Medium"
       },
       "max-water-container": {
@@ -92,11 +96,11 @@
         "date": "2026-12-16T07:18:21.759Z",
         "difficulty": "Medium"
       },
-      "longest-substring-without-duplicates": {
+      "minimum-size-subarray-sum": {
         "difficulty": "Medium",
-        "date": "2026-12-18T13:34:33.979Z"
+        "date": "2026-12-19T16:06:42.481Z"
       }
     },
-    "solved": 23
+    "solved": 24
   }
 }
