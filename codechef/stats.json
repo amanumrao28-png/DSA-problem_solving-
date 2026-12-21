@@ -163,6 +163,15 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
+      "MIDMATCH - MIDMATCH": {
+        "category": "star1",
+        "date": "2026-12-21T15:24:08.087Z",
+        "difficulty": "Beginner",
+        "displayText": "Beginner",
+        "rating": null,
+        "stars": "1★",
+        "tier": "1★ Beginner Level"
+      },
       "MINFLIPS - MINFLIPS": {
         "category": "star1",
         "date": "2026-10-26T14:43:25.717Z",
@@ -253,18 +262,18 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
-      "MIDMATCH - MIDMATCH": {
+      "MDFRQ - MDFRQ": {
         "difficulty": "Beginner",
         "rating": null,
         "stars": "1★",
         "tier": "1★ Beginner Level",
         "category": "star1",
         "displayText": "Beginner",
-        "date": "2026-12-21T15:24:08.087Z"
+        "date": "2026-12-21T15:38:17.846Z"
       }
     },
-    "solved": 29,
-    "star1": 29,
+    "solved": 30,
+    "star1": 30,
     "star2_3": 0,
     "star4_5": 0,
     "star6_7": 0
