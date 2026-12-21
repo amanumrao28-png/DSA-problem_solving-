@@ -73,6 +73,15 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
+      "DISRUN - DISRUN": {
+        "category": "star1",
+        "date": "2026-12-21T15:00:56.732Z",
+        "difficulty": "Beginner",
+        "displayText": "Beginner",
+        "rating": null,
+        "stars": "1★",
+        "tier": "1★ Beginner Level"
+      },
       "DSA3B - DSA3B": {
         "category": "star1",
         "date": "2026-10-19T13:59:20.218Z",
@@ -226,18 +235,18 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
-      "DISRUN - DISRUN": {
+      "VOWUN - VOWUN": {
         "difficulty": "Beginner",
         "rating": null,
         "stars": "1★",
         "tier": "1★ Beginner Level",
         "category": "star1",
         "displayText": "Beginner",
-        "date": "2026-12-21T15:00:56.732Z"
+        "date": "2026-12-21T15:04:00.616Z"
       }
     },
-    "solved": 26,
-    "star1": 26,
+    "solved": 27,
+    "star1": 27,
     "star2_3": 0,
     "star4_5": 0,
     "star6_7": 0
