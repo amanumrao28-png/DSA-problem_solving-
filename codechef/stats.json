@@ -226,6 +226,15 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
+      "VOWUN - VOWUN": {
+        "category": "star1",
+        "date": "2026-12-21T15:04:00.616Z",
+        "difficulty": "Beginner",
+        "displayText": "Beginner",
+        "rating": null,
+        "stars": "1★",
+        "tier": "1★ Beginner Level"
+      },
       "WHIPLASH - WHIPLASH": {
         "category": "star1",
         "date": "2026-12-16T15:35:24.232Z",
@@ -235,18 +244,18 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
-      "VOWUN - VOWUN": {
+      "STRKCNT - STRKCNT": {
         "difficulty": "Beginner",
         "rating": null,
         "stars": "1★",
         "tier": "1★ Beginner Level",
         "category": "star1",
         "displayText": "Beginner",
-        "date": "2026-12-21T15:04:00.616Z"
+        "date": "2026-12-21T15:11:33.099Z"
       }
     },
-    "solved": 27,
-    "star1": 27,
+    "solved": 28,
+    "star1": 28,
     "star2_3": 0,
     "star4_5": 0,
     "star6_7": 0
