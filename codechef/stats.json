@@ -163,6 +163,15 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
+      "MDFRQ - MDFRQ": {
+        "category": "star1",
+        "date": "2026-12-21T15:38:17.846Z",
+        "difficulty": "Beginner",
+        "displayText": "Beginner",
+        "rating": null,
+        "stars": "1★",
+        "tier": "1★ Beginner Level"
+      },
       "MIDMATCH - MIDMATCH": {
         "category": "star1",
         "date": "2026-12-21T15:24:08.087Z",
@@ -262,18 +271,18 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
-      "MDFRQ - MDFRQ": {
+      "TWOCOUPONS - TWOCOUPONS": {
         "difficulty": "Beginner",
         "rating": null,
         "stars": "1★",
         "tier": "1★ Beginner Level",
         "category": "star1",
         "displayText": "Beginner",
-        "date": "2026-12-21T15:38:17.846Z"
+        "date": "2026-12-23T14:40:36.792Z"
       }
     },
-    "solved": 30,
-    "star1": 30,
+    "solved": 31,
+    "star1": 31,
     "star2_3": 0,
     "star4_5": 0,
     "star6_7": 0
