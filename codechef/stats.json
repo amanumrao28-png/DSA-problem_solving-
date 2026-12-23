@@ -100,6 +100,15 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
+      "ERASEBLOCKS - ERASEBLOCKS": {
+        "category": "star1",
+        "date": "2026-12-23T15:10:06.043Z",
+        "difficulty": "Beginner",
+        "displayText": "Beginner",
+        "rating": null,
+        "stars": "1★",
+        "tier": "1★ Beginner Level"
+      },
       "EXACTKMOVES - EXACTKMOVES": {
         "category": "star1",
         "date": "2026-11-25T15:06:46.250Z",
@@ -307,18 +316,18 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
-      "ERASEBLOCKS - ERASEBLOCKS": {
+      "CARDREINS - CARDREINS": {
         "difficulty": "Beginner",
         "rating": null,
         "stars": "1★",
         "tier": "1★ Beginner Level",
         "category": "star1",
         "displayText": "Beginner",
-        "date": "2026-12-23T15:10:06.043Z"
+        "date": "2026-12-23T15:12:36.720Z"
       }
     },
-    "solved": 35,
-    "star1": 35,
+    "solved": 36,
+    "star1": 36,
     "star2_3": 0,
     "star4_5": 0,
     "star6_7": 0
