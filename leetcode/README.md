@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1460-number-of-substrings-containing-all-three-characters](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/1460-number-of-substrings-containing-all-three-characters) |
 | [1566-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/1566-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence) |
+| [1567-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/1567-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [1756-minimum-deletions-to-make-string-balanced](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/1756-minimum-deletions-to-make-string-balanced) |
 | [2093-check-if-string-is-a-prefix-of-array](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/2093-check-if-string-is-a-prefix-of-array) |
 | [2243-check-if-all-as-appears-before-all-bs](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/2243-check-if-all-as-appears-before-all-bs) |
@@ -107,6 +108,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1370-count-number-of-nice-subarrays](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/1370-count-number-of-nice-subarrays) |
 | [1445-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/1445-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
 | [1460-number-of-substrings-containing-all-three-characters](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/1460-number-of-substrings-containing-all-three-characters) |
+| [1567-maximum-number-of-vowels-in-a-substring-of-given-length](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/1567-maximum-number-of-vowels-in-a-substring-of-given-length) |
 | [1586-longest-subarray-of-1s-after-deleting-one-element](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/1586-longest-subarray-of-1s-after-deleting-one-element) |
 | [2552-maximum-sum-of-distinct-subarrays-with-length-k](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/2552-maximum-sum-of-distinct-subarrays-with-length-k) |
 | [2626-count-the-number-of-good-subarrays](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/2626-count-the-number-of-good-subarrays) |
