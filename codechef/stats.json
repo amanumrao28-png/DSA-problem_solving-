@@ -28,6 +28,15 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
+      "BROKENKEYS - BROKENKEYS": {
+        "category": "star1",
+        "date": "2026-12-23T14:56:53.212Z",
+        "difficulty": "Beginner",
+        "displayText": "Beginner",
+        "rating": null,
+        "stars": "1★",
+        "tier": "1★ Beginner Level"
+      },
       "CELEB - CELEB": {
         "category": "star1",
         "date": "2026-12-14T16:07:28.344Z",
@@ -298,18 +307,18 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
-      "BROKENKEYS - BROKENKEYS": {
+      "ERASEBLOCKS - ERASEBLOCKS": {
         "difficulty": "Beginner",
         "rating": null,
         "stars": "1★",
         "tier": "1★ Beginner Level",
         "category": "star1",
         "displayText": "Beginner",
-        "date": "2026-12-23T14:56:53.212Z"
+        "date": "2026-12-23T15:10:06.043Z"
       }
     },
-    "solved": 34,
-    "star1": 34,
+    "solved": 35,
+    "star1": 35,
     "star2_3": 0,
     "star4_5": 0,
     "star6_7": 0
