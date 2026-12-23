@@ -217,6 +217,15 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
+      "TWOCOUPONS - TWOCOUPONS": {
+        "category": "star1",
+        "date": "2026-12-23T14:40:36.792Z",
+        "difficulty": "Beginner",
+        "displayText": "Beginner",
+        "rating": null,
+        "stars": "1★",
+        "tier": "1★ Beginner Level"
+      },
       "UNIQRA - UNIQRA": {
         "category": "star1",
         "date": "2026-12-14T15:39:43.216Z",
@@ -271,18 +280,18 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
-      "TWOCOUPONS - TWOCOUPONS": {
+      "SHOOTSTREAK - SHOOTSTREAK": {
         "difficulty": "Beginner",
         "rating": null,
         "stars": "1★",
         "tier": "1★ Beginner Level",
         "category": "star1",
         "displayText": "Beginner",
-        "date": "2026-12-23T14:40:36.792Z"
+        "date": "2026-12-23T14:41:44.312Z"
       }
     },
-    "solved": 31,
-    "star1": 31,
+    "solved": 32,
+    "star1": 32,
     "star2_3": 0,
     "star4_5": 0,
     "star6_7": 0
