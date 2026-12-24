@@ -1,0 +1,17 @@
+{
+  "hackerrank": {
+    "solved": 1,
+    "easy": 1,
+    "medium": 0,
+    "hard": 0,
+    "unknown": 0,
+    "shas": {
+      "arrays-ds": {
+        "difficulty": "Easy",
+        "category": "easy",
+        "language": "C++11",
+        "date": "2026-12-24T03:50:26.238Z"
+      }
+    }
+  }
+}
