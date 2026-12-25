@@ -73,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0525-contiguous-array](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/0525-contiguous-array) |
 | [0605-can-place-flowers](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/0605-can-place-flowers) |
 | [0724-find-pivot-index](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/0724-find-pivot-index) |
+| [0917-boats-to-save-people](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/0917-boats-to-save-people) |
 | [0940-fruit-into-baskets](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/0940-fruit-into-baskets) |
 | [1046-max-consecutive-ones-iii](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/1046-max-consecutive-ones-iii) |
 | [1370-count-number-of-nice-subarrays](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/1370-count-number-of-nice-subarrays) |
@@ -126,6 +127,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0917-boats-to-save-people](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/0917-boats-to-save-people) |
 | [1566-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/1566-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence) |
 | [2093-check-if-string-is-a-prefix-of-array](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/2093-check-if-string-is-a-prefix-of-array) |
 | [2581-divide-players-into-teams-of-equal-skill](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/2581-divide-players-into-teams-of-equal-skill) |
@@ -134,6 +136,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0056-merge-intervals](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/0056-merge-intervals) |
 | [0435-non-overlapping-intervals](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/0435-non-overlapping-intervals) |
+| [0917-boats-to-save-people](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/0917-boats-to-save-people) |
 | [2566-number-of-unequal-triplets-in-array](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/2566-number-of-unequal-triplets-in-array) |
 | [2581-divide-players-into-teams-of-equal-skill](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/2581-divide-players-into-teams-of-equal-skill) |
 | [2586-longest-square-streak-in-an-array](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/2586-longest-square-streak-in-an-array) |
@@ -159,6 +162,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0435-non-overlapping-intervals](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/0435-non-overlapping-intervals) |
 | [0605-can-place-flowers](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/0605-can-place-flowers) |
+| [0917-boats-to-save-people](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/0917-boats-to-save-people) |
 | [2640-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/2640-maximum-number-of-integers-to-choose-from-a-range-i) |
 | [2706-minimum-score-by-changing-two-elements](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/2706-minimum-score-by-changing-two-elements) |
 | [3871-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/3871-minimum-deletions-for-at-most-k-distinct-characters) |
@@ -244,4 +248,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2227-sum-of-subarray-ranges](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/2227-sum-of-subarray-ranges) |
+## Timsort
+|  |
+| ------- |
+| [0917-boats-to-save-people](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/0917-boats-to-save-people) |
 <!---LeetCode Topics End-->
