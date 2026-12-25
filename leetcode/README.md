@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/0003-longest-substring-without-repeating-characters) |
 | [0036-valid-sudoku](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/0036-valid-sudoku) |
 | [0128-longest-consecutive-sequence](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/0128-longest-consecutive-sequence) |
+| [0523-continuous-subarray-sum](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/0523-continuous-subarray-sum) |
 | [0525-contiguous-array](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/0525-contiguous-array) |
 | [0940-fruit-into-baskets](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/0940-fruit-into-baskets) |
 | [1370-count-number-of-nice-subarrays](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/1370-count-number-of-nice-subarrays) |
@@ -70,6 +71,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0304-range-sum-query-2d-immutable](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/0304-range-sum-query-2d-immutable) |
 | [0435-non-overlapping-intervals](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/0435-non-overlapping-intervals) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/0453-minimum-moves-to-equal-array-elements) |
+| [0523-continuous-subarray-sum](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/0523-continuous-subarray-sum) |
 | [0525-contiguous-array](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/0525-contiguous-array) |
 | [0605-can-place-flowers](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/0605-can-place-flowers) |
 | [0724-find-pivot-index](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/0724-find-pivot-index) |
@@ -171,6 +173,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0303-range-sum-query-immutable](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/0303-range-sum-query-immutable) |
 | [0304-range-sum-query-2d-immutable](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/0304-range-sum-query-2d-immutable) |
+| [0523-continuous-subarray-sum](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/0523-continuous-subarray-sum) |
 | [0525-contiguous-array](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/0525-contiguous-array) |
 | [0724-find-pivot-index](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/0724-find-pivot-index) |
 | [1046-max-consecutive-ones-iii](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/1046-max-consecutive-ones-iii) |
@@ -185,6 +188,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/0453-minimum-moves-to-equal-array-elements) |
+| [0523-continuous-subarray-sum](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/0523-continuous-subarray-sum) |
 | [1370-count-number-of-nice-subarrays](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/1370-count-number-of-nice-subarrays) |
 | [2278-find-three-consecutive-integers-that-sum-to-a-given-number](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/2278-find-three-consecutive-integers-that-sum-to-a-given-number) |
 | [3625-stone-removal-game](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/3625-stone-removal-game) |
@@ -252,4 +256,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0917-boats-to-save-people](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/0917-boats-to-save-people) |
+## Pigeonhole Principle
+|  |
+| ------- |
+| [0523-continuous-subarray-sum](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/0523-continuous-subarray-sum) |
 <!---LeetCode Topics End-->
