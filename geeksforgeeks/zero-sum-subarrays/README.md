@@ -1,0 +1,8 @@
+<h2><a href="https://www.geeksforgeeks.org/problems/zero-sum-subarrays1825/1?utm_source=chatgpt.com">Zero Sum Subarrays</a></h2><h3>Difficulty: Medium</h3><hr><div class="problems_problem_content__Xm_eO" style="--text-color: var(--problem-text-color);"><p><span style="font-size: 14pt;">Given an array <strong>arr[]</strong> of integers. Find the total count of subarrays with their sum equal to 0.</span></p><p><span style="font-size: 14pt;"><strong>Examples:</strong></span></p><pre><span style="font-size: 14pt;"><strong>Input: </strong>arr[] = [0, 0, 5, 5, 0, 0]
+<strong>Output: </strong>6<strong>
+Explanation: </strong>The 6 subarrays are [0], [0], [0], [0], [0,0], and [0,0].</span></pre><pre><span style="font-size: 14pt;"><strong>Input: </strong>arr[] = [6, -1, -3, 4, -2, 2, 4, 6, -12, -7]
+<strong>Output: </strong>4<strong>
+Explanation: </strong>The 4 subarrays are [-1, -3, 4], [-2, 2], [2, 4, 6, -12], <br></span><span style="font-size: 14pt;">and [-1, -3, 4, -2, 2]
+</span></pre><pre><span style="font-size: 14pt;"><strong>Input: </strong>arr[] = [0]
+<strong>Output: </strong>1<strong>
+Explanation: </strong>The only subarray is [0].</span></pre></div><p><span style=font-size:18px><strong>Company Tags : </strong><br><code>Amazon</code>&nbsp;<code>Microsoft</code>&nbsp;<code>OYO Rooms</code>&nbsp;<br><p><span style=font-size:18px><strong>Topic Tags : </strong><br><code>Arrays</code>&nbsp;<code>Hash</code>&nbsp;
