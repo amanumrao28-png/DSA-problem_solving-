@@ -2,11 +2,15 @@
   "neetcode": {
     "easy": 10,
     "hard": 2,
-    "medium": 16,
+    "medium": 17,
     "shas": {
       "anagram-groups": {
         "date": "2026-12-15T09:16:48.837Z",
         "difficulty": "Medium"
+      },
+      "binary-search": {
+        "date": "2026-12-26T11:37:23.027Z",
+        "difficulty": "Easy"
       },
       "buy-and-sell-crypto": {
         "date": "2026-12-18T13:21:42.985Z",
@@ -112,11 +116,11 @@
         "date": "2026-12-16T07:18:21.759Z",
         "difficulty": "Medium"
       },
-      "binary-search": {
-        "difficulty": "Easy",
-        "date": "2026-12-26T11:37:23.027Z"
+      "search-2d-matrix": {
+        "difficulty": "Medium",
+        "date": "2026-12-26T11:48:13.277Z"
       }
     },
-    "solved": 28
+    "solved": 29
   }
 }
