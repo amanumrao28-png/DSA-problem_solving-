@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3871-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/3871-minimum-deletions-for-at-most-k-distinct-characters) |
 | [4008-restore-finishing-order](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/4008-restore-finishing-order) |
 | [4087-maximum-substrings-with-distinct-start](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/4087-maximum-substrings-with-distinct-start) |
+| [4212-toggle-light-bulbs](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/4212-toggle-light-bulbs) |
 ## String
 |  |
 | ------- |
@@ -108,6 +109,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3475-minimum-operations-to-make-binary-array-elements-equal-to-one-i](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/3475-minimum-operations-to-make-binary-array-elements-equal-to-one-i) |
 | [4008-restore-finishing-order](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/4008-restore-finishing-order) |
 | [4116-minimum-moves-to-equal-array-elements-iii](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/4116-minimum-moves-to-equal-array-elements-iii) |
+| [4212-toggle-light-bulbs](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/4212-toggle-light-bulbs) |
 | [4280-count-digit-appearances](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/4280-count-digit-appearances) |
 ## Enumeration
 |  |
@@ -148,6 +150,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2640-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/2640-maximum-number-of-integers-to-choose-from-a-range-i) |
 | [2706-minimum-score-by-changing-two-elements](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/2706-minimum-score-by-changing-two-elements) |
 | [3871-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/3871-minimum-deletions-for-at-most-k-distinct-characters) |
+| [4212-toggle-light-bulbs](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/4212-toggle-light-bulbs) |
 ## Binary Search
 |  |
 | ------- |
@@ -237,6 +240,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2278-find-three-consecutive-integers-that-sum-to-a-given-number](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/2278-find-three-consecutive-integers-that-sum-to-a-given-number) |
 | [2606-difference-between-ones-and-zeros-in-row-and-column](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/2606-difference-between-ones-and-zeros-in-row-and-column) |
 | [3625-stone-removal-game](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/3625-stone-removal-game) |
+| [4212-toggle-light-bulbs](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/4212-toggle-light-bulbs) |
 ## Sqrt Decomposition
 |  |
 | ------- |
