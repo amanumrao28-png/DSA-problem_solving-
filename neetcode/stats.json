@@ -2,7 +2,7 @@
   "neetcode": {
     "easy": 10,
     "hard": 2,
-    "medium": 18,
+    "medium": 19,
     "shas": {
       "anagram-groups": {
         "date": "2026-12-15T09:16:48.837Z",
@@ -23,6 +23,10 @@
       "duplicate-integer": {
         "date": "2026-12-14T06:39:19.069Z",
         "difficulty": "Easy"
+      },
+      "eating-bananas": {
+        "date": "2026-12-26T13:51:37.992Z",
+        "difficulty": "Medium"
       },
       "find-pivot-index": {
         "date": "2026-12-15T08:13:05.539Z",
@@ -120,11 +124,11 @@
         "date": "2026-12-16T07:18:21.759Z",
         "difficulty": "Medium"
       },
-      "eating-bananas": {
+      "find-minimum-in-rotated-sorted-array": {
         "difficulty": "Medium",
-        "date": "2026-12-26T13:51:37.992Z"
+        "date": "2026-12-26T14:04:54.729Z"
       }
     },
-    "solved": 30
+    "solved": 31
   }
 }
