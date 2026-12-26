@@ -2,7 +2,7 @@
   "neetcode": {
     "easy": 10,
     "hard": 2,
-    "medium": 17,
+    "medium": 18,
     "shas": {
       "anagram-groups": {
         "date": "2026-12-15T09:16:48.837Z",
@@ -84,6 +84,10 @@
         "date": "2026-12-17T13:00:47.359Z",
         "difficulty": "Medium"
       },
+      "search-2d-matrix": {
+        "date": "2026-12-26T11:48:13.277Z",
+        "difficulty": "Medium"
+      },
       "sliding-window-maximum": {
         "date": "2026-12-20T07:33:19.910Z",
         "difficulty": "Hard"
@@ -116,11 +120,11 @@
         "date": "2026-12-16T07:18:21.759Z",
         "difficulty": "Medium"
       },
-      "search-2d-matrix": {
+      "eating-bananas": {
         "difficulty": "Medium",
-        "date": "2026-12-26T11:48:13.277Z"
+        "date": "2026-12-26T13:51:37.992Z"
       }
     },
-    "solved": 29
+    "solved": 30
   }
 }
