@@ -49,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3379-score-of-a-string](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/3379-score-of-a-string) |
 | [3871-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/3871-minimum-deletions-for-at-most-k-distinct-characters) |
 | [4087-maximum-substrings-with-distinct-start](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/4087-maximum-substrings-with-distinct-start) |
+| [4275-traffic-signal-color](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/4275-traffic-signal-color) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -198,6 +199,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2278-find-three-consecutive-integers-that-sum-to-a-given-number](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/2278-find-three-consecutive-integers-that-sum-to-a-given-number) |
 | [3625-stone-removal-game](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/3625-stone-removal-game) |
 | [4116-minimum-moves-to-equal-array-elements-iii](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/4116-minimum-moves-to-equal-array-elements-iii) |
+| [4275-traffic-signal-color](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/4275-traffic-signal-color) |
 | [4280-count-digit-appearances](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/4280-count-digit-appearances) |
 ## Depth-First Search
 |  |
@@ -241,6 +243,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2606-difference-between-ones-and-zeros-in-row-and-column](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/2606-difference-between-ones-and-zeros-in-row-and-column) |
 | [3625-stone-removal-game](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/3625-stone-removal-game) |
 | [4212-toggle-light-bulbs](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/4212-toggle-light-bulbs) |
+| [4275-traffic-signal-color](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/4275-traffic-signal-color) |
 ## Sqrt Decomposition
 |  |
 | ------- |
