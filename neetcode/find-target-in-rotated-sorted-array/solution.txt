@@ -1,0 +1,10 @@
+start=mid+1;
+        }
+        int pivot=start;
+        start=0;
+        end=n-1;
+        if(target>=nums[pivot]&&target<nums[end])
+        start=pivot;
+        else
+        end=pivot-1;
+        while(start<=end)
