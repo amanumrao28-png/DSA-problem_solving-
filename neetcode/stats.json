@@ -2,7 +2,7 @@
   "neetcode": {
     "easy": 10,
     "hard": 2,
-    "medium": 19,
+    "medium": 20,
     "shas": {
       "anagram-groups": {
         "date": "2026-12-15T09:16:48.837Z",
@@ -26,6 +26,10 @@
       },
       "eating-bananas": {
         "date": "2026-12-26T13:51:37.992Z",
+        "difficulty": "Medium"
+      },
+      "find-minimum-in-rotated-sorted-array": {
+        "date": "2026-12-26T14:04:54.729Z",
         "difficulty": "Medium"
       },
       "find-pivot-index": {
@@ -124,11 +128,11 @@
         "date": "2026-12-16T07:18:21.759Z",
         "difficulty": "Medium"
       },
-      "find-minimum-in-rotated-sorted-array": {
+      "find-target-in-rotated-sorted-array": {
         "difficulty": "Medium",
-        "date": "2026-12-26T14:04:54.729Z"
+        "date": "2026-12-27T05:07:59.715Z"
       }
     },
-    "solved": 31
+    "solved": 32
   }
 }
