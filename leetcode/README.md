@@ -66,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0033-search-in-rotated-sorted-array](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/0033-search-in-rotated-sorted-array) |
 | [0036-valid-sudoku](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/0036-valid-sudoku) |
 | [0056-merge-intervals](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/0056-merge-intervals) |
 | [0057-insert-interval](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/0057-insert-interval) |
@@ -156,6 +157,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0033-search-in-rotated-sorted-array](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/0033-search-in-rotated-sorted-array) |
 | [0278-first-bad-version](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/0278-first-bad-version) |
 | [0907-koko-eating-bananas](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/0907-koko-eating-bananas) |
 | [1046-max-consecutive-ones-iii](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/1046-max-consecutive-ones-iii) |
