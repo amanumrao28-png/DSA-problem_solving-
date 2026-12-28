@@ -37,6 +37,15 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
+      "CARDREINS - CARDREINS": {
+        "category": "star1",
+        "date": "2026-12-23T15:12:36.720Z",
+        "difficulty": "Beginner",
+        "displayText": "Beginner",
+        "rating": null,
+        "stars": "1★",
+        "tier": "1★ Beginner Level"
+      },
       "CELEB - CELEB": {
         "category": "star1",
         "date": "2026-12-14T16:07:28.344Z",
@@ -316,18 +325,18 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
-      "CARDREINS - CARDREINS": {
+      "SILMED - SILMED": {
         "difficulty": "Beginner",
         "rating": null,
         "stars": "1★",
         "tier": "1★ Beginner Level",
         "category": "star1",
         "displayText": "Beginner",
-        "date": "2026-12-23T15:12:36.720Z"
+        "date": "2026-12-28T13:58:48.871Z"
       }
     },
-    "solved": 36,
-    "star1": 36,
+    "solved": 37,
+    "star1": 37,
     "star2_3": 0,
     "star4_5": 0,
     "star6_7": 0
