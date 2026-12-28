@@ -114,6 +114,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [4116-minimum-moves-to-equal-array-elements-iii](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/4116-minimum-moves-to-equal-array-elements-iii) |
 | [4212-toggle-light-bulbs](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/4212-toggle-light-bulbs) |
 | [4280-count-digit-appearances](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/4280-count-digit-appearances) |
+| [4330-minimum-lights-to-illuminate-a-road](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/4330-minimum-lights-to-illuminate-a-road) |
 ## Enumeration
 |  |
 | ------- |
@@ -191,6 +192,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1370-count-number-of-nice-subarrays](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/1370-count-number-of-nice-subarrays) |
 | [3034-points-that-intersect-with-cars](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/3034-points-that-intersect-with-cars) |
 | [3475-minimum-operations-to-make-binary-array-elements-equal-to-one-i](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/3475-minimum-operations-to-make-binary-array-elements-equal-to-one-i) |
+| [4330-minimum-lights-to-illuminate-a-road](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/4330-minimum-lights-to-illuminate-a-road) |
 ## Quicksort
 |  |
 | ------- |
