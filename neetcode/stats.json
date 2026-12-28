@@ -1,7 +1,7 @@
 {
   "neetcode": {
     "easy": 10,
-    "hard": 2,
+    "hard": 3,
     "medium": 20,
     "shas": {
       "anagram-groups": {
@@ -35,6 +35,10 @@
       "find-pivot-index": {
         "date": "2026-12-15T08:13:05.539Z",
         "difficulty": "Easy"
+      },
+      "find-target-in-rotated-sorted-array": {
+        "date": "2026-12-27T05:07:59.715Z",
+        "difficulty": "Medium"
       },
       "is-anagram": {
         "date": "2026-12-14T06:47:56.840Z",
@@ -128,11 +132,11 @@
         "date": "2026-12-16T07:18:21.759Z",
         "difficulty": "Medium"
       },
-      "find-target-in-rotated-sorted-array": {
-        "difficulty": "Medium",
-        "date": "2026-12-27T05:07:59.715Z"
+      "median-of-two-sorted-arrays": {
+        "difficulty": "Hard",
+        "date": "2026-12-28T06:43:00.112Z"
       }
     },
-    "solved": 32
+    "solved": 33
   }
 }
