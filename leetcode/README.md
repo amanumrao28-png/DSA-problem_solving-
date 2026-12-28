@@ -79,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0525-contiguous-array](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/0525-contiguous-array) |
 | [0605-can-place-flowers](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/0605-can-place-flowers) |
 | [0724-find-pivot-index](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/0724-find-pivot-index) |
+| [0907-koko-eating-bananas](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/0907-koko-eating-bananas) |
 | [0917-boats-to-save-people](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/0917-boats-to-save-people) |
 | [0940-fruit-into-baskets](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/0940-fruit-into-baskets) |
 | [1046-max-consecutive-ones-iii](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/1046-max-consecutive-ones-iii) |
@@ -155,6 +156,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0907-koko-eating-bananas](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/0907-koko-eating-bananas) |
 | [1046-max-consecutive-ones-iii](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/1046-max-consecutive-ones-iii) |
 | [2586-longest-square-streak-in-an-array](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/2586-longest-square-streak-in-an-array) |
 | [2640-maximum-number-of-integers-to-choose-from-a-range-i](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/2640-maximum-number-of-integers-to-choose-from-a-range-i) |
