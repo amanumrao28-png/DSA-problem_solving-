@@ -1,0 +1,9 @@
+{m2=nums1[i];
+                if(nums1[i]<nums2[j])
+            {
+            if(i<l1&&j<l2)
+            m1=m2;
+        {
+        for(int count=0;count<((l1+l2)/2)+1;count++)
+        int i=0,j=0;
+        int m1=0,m2=0;
