@@ -253,6 +253,15 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
+      "SMSTR - SMSTR": {
+        "category": "star1",
+        "date": "2026-12-28T14:00:19.089Z",
+        "difficulty": "Beginner",
+        "displayText": "Beginner",
+        "rating": null,
+        "stars": "1★",
+        "tier": "1★ Beginner Level"
+      },
       "STRKCNT - STRKCNT": {
         "category": "star1",
         "date": "2026-12-21T15:11:33.099Z",
@@ -334,18 +343,18 @@
         "stars": "1★",
         "tier": "1★ Beginner Level"
       },
-      "SMSTR - SMSTR": {
+      "FANLA - FANLA": {
         "difficulty": "Beginner",
         "rating": null,
         "stars": "1★",
         "tier": "1★ Beginner Level",
         "category": "star1",
         "displayText": "Beginner",
-        "date": "2026-12-28T14:00:19.089Z"
+        "date": "2026-12-28T14:08:39.449Z"
       }
     },
-    "solved": 38,
-    "star1": 38,
+    "solved": 39,
+    "star1": 39,
     "star2_3": 0,
     "star4_5": 0,
     "star6_7": 0
