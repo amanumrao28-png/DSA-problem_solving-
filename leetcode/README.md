@@ -156,6 +156,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/0278-first-bad-version) |
 | [0907-koko-eating-bananas](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/0907-koko-eating-bananas) |
 | [1046-max-consecutive-ones-iii](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/1046-max-consecutive-ones-iii) |
 | [2586-longest-square-streak-in-an-array](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/2586-longest-square-streak-in-an-array) |
@@ -271,4 +272,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0523-continuous-subarray-sum](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/0523-continuous-subarray-sum) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/0278-first-bad-version) |
 <!---LeetCode Topics End-->
