@@ -1,0 +1,17 @@
+<h2><a href="https://neetcode.io/problems/merge-k-sorted-linked-lists/solution?list=neetcode150" target="_blank" rel="noopener noreferrer">Merge K Sorted Linked Lists</a></h2>
+
+| | |
+|---|---|
+| **Difficulty** | Hard |
+| **Language** | 1x |
+| **Verdict** | ✅ Accepted |
+| **Problem Link** | [NeetCode](https://neetcode.io/problems/merge-k-sorted-linked-lists/solution?list=neetcode150) |
+
+## Topics
+`Hard` `Linked List` `Divide and Conquer` `Heap (Priority Queue)` `Merge Sort`
+
+---
+
+## Problem Statement
+
+<span _ngcontent-ng-c862831713="">Initialize empty nodes array and start processing lists</span><span _ngcontent-ng-c862831713="" aria-hidden="true" data-caption="Initialize empty nodes array and start processing lists"></span><span _ngcontent-ng-c862831713="" aria-hidden="true" data-caption="Start processing first list [1→4→5]"></span><span _ngcontent-ng-c862831713="" aria-hidden="true" data-caption="Append value 1 from first list"></span><span _ngcontent-ng-c862831713="" aria-hidden="true" data-caption="Append value 4 from first list"></span><span _ngcontent-ng-c862831713="" aria-hidden="true" data-caption="Append value 5 from first list"></span><span _ngcontent-ng-c862831713="" aria-hidden="true" data-caption="Start processing second list [1→3→4]"></span><span _ngcontent-ng-c862831713="" aria-hidden="true" data-caption="Append value 1 from second list"></span><span _ngcontent-ng-c862831713="" aria-hidden="true" data-caption="Append value 3 from second list"></span><span _ngcontent-ng-c862831713="" aria-hidden="true" data-caption="Append value 4 from second list"></span><span _ngcontent-ng-c862831713="" aria-hidden="true" data-caption="Start processing third list [2→6]"></span><span _ngcontent-ng-c862831713="" aria-hidden="true" data-caption="Append value 2 from third list"></span><span _ngcontent-ng-c862831713="" aria-hidden="true" data-caption="Append value 6 from third list"></span><span _ngcontent-ng-c862831713="" aria-hidden="true" data-caption="Sort the collected values in ascending order"></span><span _ngcontent-ng-c862831713="" aria-hidden="true" data-caption="Create dummy head node res; cur points to it"></span><span _ngcontent-ng-c862831713="" aria-hidden="true" data-caption="Add node with value 1 to result list"></span><span _ngcontent-ng-c862831713="" aria-hidden="true" data-caption="Add node with value 1 to result list"></span><span _ngcontent-ng-c862831713="" aria-hidden="true" data-caption="Add node with value 2 to result list"></span><span _ngcontent-ng-c862831713="" aria-hidden="true" data-caption="Add node with value 3 to result list"></span><span _ngcontent-ng-c862831713="" aria-hidden="true" data-caption="Add node with value 4 to result list"></span><span _ngcontent-ng-c862831713="" aria-hidden="true" data-caption="Add node with value 4 to result list"></span><span _ngcontent-ng-c862831713="" aria-hidden="true" data-caption="Add node with value 5 to result list"></span><span _ngcontent-ng-c862831713="" aria-hidden="true" data-caption="Add node with value 6 to result list"></span><span _ngcontent-ng-c862831713="" aria-hidden="true" data-caption="Return res.next, the merged list [1, 1, 2, 3, 4, 4, 5, 6]"></span><!----><!----><!---->
