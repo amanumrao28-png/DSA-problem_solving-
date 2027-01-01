@@ -1,0 +1,10 @@
+*     ListNode(int x, ListNode *next) : val(x), next(next) {}
+ * };
+ */
+
+class Solution {
+public:
+    ListNode* removeNthFromEnd(ListNode* head, int n) {
+        ListNode dummy(0,head);
+        ListNode* left=&dummy;
+        ListNode* right=head;
