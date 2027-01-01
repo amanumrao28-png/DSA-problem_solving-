@@ -2,7 +2,7 @@
   "neetcode": {
     "easy": 13,
     "hard": 3,
-    "medium": 20,
+    "medium": 21,
     "shas": {
       "anagram-groups": {
         "date": "2026-12-15T09:16:48.837Z",
@@ -46,6 +46,10 @@
       },
       "is-palindrome": {
         "date": "2026-12-17T12:18:14.285Z",
+        "difficulty": "Easy"
+      },
+      "linked-list-cycle-detection": {
+        "date": "2027-01-01T16:20:12.016Z",
         "difficulty": "Easy"
       },
       "longest-consecutive-sequence": {
@@ -144,11 +148,11 @@
         "date": "2026-12-16T07:18:21.759Z",
         "difficulty": "Medium"
       },
-      "linked-list-cycle-detection": {
-        "difficulty": "Easy",
-        "date": "2027-01-01T16:20:12.016Z"
+      "reorder-linked-list": {
+        "difficulty": "Medium",
+        "date": "2027-01-01T16:59:43.307Z"
       }
     },
-    "solved": 36
+    "solved": 37
   }
 }
