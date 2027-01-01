@@ -1,0 +1,10 @@
+}
+            fast=fast->next->next;
+        ListNode* second=slow->next;
+        ListNode* prev=slow->next=nullptr;
+        while(second!=nullptr)
+        {
+            ListNode* tmp=second->next;
+            second->next=prev;
+            prev=second;
+            second=tmp;
