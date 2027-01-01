@@ -2,8 +2,12 @@
   "neetcode": {
     "easy": 13,
     "hard": 3,
-    "medium": 23,
+    "medium": 24,
     "shas": {
+      "add-two-numbers": {
+        "date": "2027-01-01T17:10:01.238Z",
+        "difficulty": "Medium"
+      },
       "anagram-groups": {
         "date": "2026-12-15T09:16:48.837Z",
         "difficulty": "Medium"
@@ -156,11 +160,11 @@
         "date": "2026-12-16T07:18:21.759Z",
         "difficulty": "Medium"
       },
-      "add-two-numbers": {
+      "find-duplicate-integer": {
         "difficulty": "Medium",
-        "date": "2027-01-01T17:10:01.238Z"
+        "date": "2027-01-01T17:12:53.772Z"
       }
     },
-    "solved": 39
+    "solved": 40
   }
 }
