@@ -1,6 +1,6 @@
 {
   "neetcode": {
-    "easy": 12,
+    "easy": 13,
     "hard": 3,
     "medium": 20,
     "shas": {
@@ -67,6 +67,10 @@
       "median-of-two-sorted-arrays": {
         "date": "2026-12-28T06:43:00.112Z",
         "difficulty": "Hard"
+      },
+      "merge-two-sorted-linked-lists": {
+        "date": "2026-12-29T07:18:07.918Z",
+        "difficulty": "Easy"
       },
       "minimum-size-subarray-sum": {
         "date": "2026-12-19T16:06:42.481Z",
@@ -140,11 +144,11 @@
         "date": "2026-12-16T07:18:21.759Z",
         "difficulty": "Medium"
       },
-      "merge-two-sorted-linked-lists": {
+      "linked-list-cycle-detection": {
         "difficulty": "Easy",
-        "date": "2026-12-29T07:18:07.918Z"
+        "date": "2027-01-01T16:20:12.016Z"
       }
     },
-    "solved": 35
+    "solved": 36
   }
 }
