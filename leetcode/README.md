@@ -137,6 +137,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0908-middle-of-the-linked-list](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/0908-middle-of-the-linked-list) |
 | [0917-boats-to-save-people](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/0917-boats-to-save-people) |
 | [1566-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/1566-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence) |
 | [2093-check-if-string-is-a-prefix-of-array](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/2093-check-if-string-is-a-prefix-of-array) |
@@ -280,4 +281,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0278-first-bad-version](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/0278-first-bad-version) |
+## Linked List
+|  |
+| ------- |
+| [0908-middle-of-the-linked-list](https://github.com/amanumrao28-png/DSA-problem_solving-/tree/master/LeetCode/0908-middle-of-the-linked-list) |
 <!---LeetCode Topics End-->
